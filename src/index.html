@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Course Boilerplate</title>
+    <link rel="stylesheet" href="css/dist/main.css" />
+  </head>
+  <body class="bg-slate-200">
+    <section
+      class="flex flex-col items-center justify-center w-full min-h-screen mx-auto md:flex-row"
+    >
+      <div class="flex flex-col items-center justify-center flex-1 w-full p-4">
+        <div
+          class="flex flex-col items-center justify-center w-full max-w-xl gap-4"
+        >
+          <img
+            class="duration-300 cursor-pointer w-36 hover:scale-110"
+            src="./assets/user.png"
+            alt="Logo"
+          />
+          <h1 class="text-4xl font-bold mb-7">Login</h1>
+
+          <input
+            class="w-full p-2 bg-white rounded-lg outline-none"
+            type="text"
+            placeholder="Digite o seu email..."
+          />
+
+          <input
+            class="w-full p-2 bg-white rounded-lg outline-none"
+            type="password"
+            placeholder="**********************"
+          />
+          <div class="flex items-center justify-between w-full">
+            <div class="flex items-center gap-2">
+              <input type="checkbox" />
+              <label class="font-medium">Lembrar senha</label>
+            </div>
+            <a class="text-sky-600" href="#">Esqueceu a senha?</a>
+          </div>
+          <button
+            class="w-full p-2 text-lg font-medium text-white duration-200 bg-blue-600 rounded-lg cursor-pointer hover:bg-blue-400"
+          >
+            Acessar
+          </button>
+        </div>
+      </div>
+      <div
+        class="flex-1 hidden w-full bg-blue-400 cursor-pointer hover:text-sky-500 md:flex"
+      >
+        Item 2
+      </div>
+    </section>
+  </body>
+</html>
